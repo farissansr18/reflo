@@ -1,0 +1,567 @@
+/* Import Google Fonts yang Modern & Estetik */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #FFFDF9;
+    color: #26322E;
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .logo, .btn-primary, .fak-card {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* NAVIGASI ATAS */
+header {
+    background-color: rgba(255, 235, 211, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #FFB6A6;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1120px;
+    margin: auto;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #26322E;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-badge {
+    background-color: #9BCEC1;
+    color: #1c2b26;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #26322E;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 8px 18px;
+    border-radius: 25px;
+    transition: all 0.25s ease;
+}
+
+nav a:hover {
+    background-color: #9BCEC1;
+}
+
+nav a.active {
+    background-color: #FFB6A6;
+    box-shadow: 0 4px 12px rgba(255, 182, 166, 0.45);
+}
+
+/* WELCOME SCREEN */
+.welcome-screen {
+    min-height: calc(100vh - 70px);
+    background: radial-gradient(circle at top right, #9BCEC1 0%, #FFEBD3 55%, #FFFDF9 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    position: relative;
+}
+
+.welcome-pill {
+    background-color: #ffffff;
+    border: 2px solid #9BCEC1;
+    color: #26322E;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 6px 18px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
+
+.welcome-screen h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 780px;
+    margin-bottom: 18px;
+    color: #26322E;
+}
+
+.welcome-screen h1 span {
+    background: linear-gradient(120deg, #FFB6A6 0%, #FFB6A6 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 38%;
+    background-position: 0 88%;
+}
+
+.welcome-screen p {
+    max-width: 600px;
+    font-size: 1.12rem;
+    color: #46544f;
+    margin-bottom: 35px;
+}
+
+.cta-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-primary {
+    background-color: #FFB6A6;
+    color: #26322E;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 16px 34px;
+    border-radius: 50px;
+    border: 2px solid #26322E;
+    box-shadow: 4px 4px 0px #26322E;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-primary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #26322E;
+    background-color: #9BCEC1;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #26322E;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 16px 28px;
+    border-radius: 50px;
+    border: 2px solid #9BCEC1;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #FFEBD3;
+}
+
+/* AREA SEARCH & PILIH FAKULTAS */
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+#explore-section {
+    display: none;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    scroll-margin-top: 70px;
+}
+
+#explore-section:target,
+#explore-section:has(.fakultas-panel:target),
+#explore-section:has(#grid-15-fakultas:target),
+#explore-section.buka {
+    display: block;
+}
+
+.explorer-box {
+    background-color: #FFEBD3;
+    border: 3px solid #26322E;
+    border-radius: 28px;
+    padding: 36px 30px;
+    box-shadow: 8px 8px 0px #9BCEC1;
+    margin-bottom: 40px;
+}
+
+.explorer-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 28px auto;
+}
+
+.explorer-header h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+/* Search Bar */
+.search-bar-container {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    background: #ffffff;
+    border: 2.5px solid #26322E;
+    border-radius: 50px;
+    padding: 6px 8px 6px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 4px 4px 0px #FFB6A6;
+}
+
+.search-bar-container input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    color: #26322E;
+    background: transparent;
+}
+
+.search-hint {
+    background-color: #9BCEC1;
+    color: #26322E;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 10px 20px;
+    border-radius: 40px;
+    text-decoration: none;
+}
+
+/* Grid 13 Fakultas */
+.fakultas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 14px;
+}
+
+.fak-card {
+    background-color: #ffffff;
+    border: 2px solid #26322E;
+    border-radius: 16px;
+    padding: 16px;
+    text-decoration: none;
+    color: #26322E;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+    box-shadow: 3px 3px 0px #9BCEC1;
+}
+
+.fak-card:hover {
+    background-color: #FFB6A6;
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px #26322E;
+}
+
+.fak-card h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.fak-card span {
+    font-size: 0.78rem;
+    font-family: 'DM Sans', sans-serif;
+    color: #4f5d58;
+    line-height: 1.3;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.fak-action {
+    font-size: 0.78rem;
+    font-weight: 700;
+    background-color: #FFEBD3;
+    padding: 4px 10px;
+    border-radius: 10px;
+    align-self: flex-start;
+    border: 1px solid #26322E;
+}
+
+/* PANEL DETAIL LOKASI */
+.fakultas-panel {
+    display: none;
+    background-color: #ffffff;
+    border: 3px solid #26322E;
+    border-radius: 24px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 8px 8px 0px #FFB6A6;
+    scroll-margin-top: 90px;
+    animation: fadeSlideUp 0.35s ease forwards;
+}
+
+.fakultas-panel:target {
+    display: block;
+}
+
+@keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.panel-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    border-bottom: 2px dashed #9BCEC1;
+}
+
+.panel-top h3 {
+    font-size: 1.5rem;
+    color: #26322E;
+}
+
+.btn-close-panel {
+    background-color: #FFB6A6;
+    color: #26322E;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 2px solid #26322E;
+    transition: 0.2s;
+}
+
+.btn-close-panel:hover {
+    background-color: #9BCEC1;
+}
+
+.lokasi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.lokasi-item {
+    background-color: #FFFDF9;
+    border: 2px solid #26322E;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.lokasi-badge {
+    background-color: #9BCEC1;
+    color: #26322E;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 8px 16px;
+    border-bottom: 2px solid #26322E;
+}
+
+.foto-placeholder {
+    width: 100%;
+    height: 220px;
+    background-color: #FFEBD3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 2px solid #26322E;
+}
+
+.foto-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+}
+
+.lokasi-body {
+    padding: 20px;
+}
+
+.lokasi-body h4 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+.lokasi-body p {
+    font-size: 0.95rem;
+    color: #46544f;
+    margin-bottom: 12px;
+}
+
+.patokan-tag {
+    background-color: #FFEBD3;
+    border-left: 4px solid #FFB6A6;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+}
+
+/* CONTENT CARD (Latar Belakang, About Me, Future Me) */
+.content-card {
+    background-color: #ffffff;
+    border: 2.5px solid #26322E;
+    border-radius: 24px;
+    padding: 32px;
+    margin-bottom: 30px;
+    box-shadow: 6px 6px 0px #FFEBD3;
+}
+
+.tag-heading {
+    display: inline-block;
+    background-color: #9BCEC1;
+    border: 2px solid #26322E;
+    padding: 5px 16px;
+    border-radius: 12px;
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+}
+
+.content-card p {
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.ref-list {
+    margin-left: 22px;
+    margin-bottom: 20px;
+}
+
+.ref-list li {
+    margin-bottom: 8px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.team-card {
+    background-color: #FFEBD3;
+    border: 2.5px solid #26322E;
+    border-radius: 20px;
+    padding: 26px 20px;
+    text-align: center;
+    box-shadow: 5px 5px 0px #9BCEC1;
+}
+
+.team-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #26322E;
+    background-color: #FFB6A6;
+    margin-bottom: 14px;
+}
+
+.milestone-card {
+    background-color: #FFFDF9;
+    border: 2.5px solid #26322E;
+    border-left: 8px solid #FFB6A6;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #FFEBD3;
+    border-top: 3px solid #26322E;
+    text-align: center;
+    padding: 24px;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .welcome-screen h1 { font-size: 2.2rem; }
+    .nav-container { flex-direction: column; gap: 10px; }
+}
+
+/* KOTAK PETA GOOGLE MAPS DI DALAM GRID (SEBELAH KANAN KARTU) */
+.peta-panel-wrapper {
+    background-color: #FFFDF9;
+    border: 2px solid #26322E;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.peta-header {
+    background-color: #FFB6A6;
+    padding: 10px 16px;
+    border-bottom: 2px solid #26322E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.peta-header h4 {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #26322E;
+    margin: 0;
+}
+
+.btn-maps-link {
+    background-color: #ffffff;
+    color: #26322E;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 5px 12px;
+    border-radius: 14px;
+    border: 1.5px solid #26322E;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.btn-maps-link:hover {
+    background-color: #9BCEC1;
+}
+
+.peta-panel-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 290px;
+    border: none !important;
+    display: block;
+    flex: 1;
+}
+
+/* Otomatis melebar penuh mengisi space kosong jika kartu peta sendirian di baris baru */
+.lokasi-grid > .peta-panel-wrapper:nth-child(odd) {
+    grid-column: 1 / -1;
+}

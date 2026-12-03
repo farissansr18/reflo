@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REFLO — Refill Location Universitas Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"> REFLO <span class="logo-badge">Refill Location</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Homepage</a></li>
+                    <li><a href="about2.html">Latar Belakang</a></li>
+                    <li><a href="aboutme.html">About Me</a></li>
+                    <li><a href="futureme.html">Future Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="welcome-screen">
+        <div class="welcome-pill">Kampus Universitas Indonesia Depok</div>
+        <h1>Welcome to <span>REFLO</span></h1>
+        <p>
+            Bingung dimana lokasi refill air di fakultasmu? find your refill location on reflo
+        </p>
+        <div class="cta-group">
+            <a href="#explore-section" class="btn-primary" onclick="bukaFakultas()">🔍 Find Refill Location</a>
+            <a href="about2.html" class="btn-secondary">Baca Latar Belakang</a>
+        </div>
+    </section>
+
+    <div id="explore-section" class="container">
+        <div class="explorer-box">
+            <div class="explorer-header">
+                <h2>Pilih Fakultas Tujuanmu</h2>
+                <p>Ketik nama fakultasmu di kolom pencarian</p>
+            </div>
+
+            <div class="search-bar-container">
+                <span>🔎</span>
+                <input type="text" id="search-fakultas" placeholder="Ketik fakultas (contoh: FIB, FASILKOM, FT, RIK, VOKASI)...">
+                <a href="#grid-15-fakultas" class="search-hint">Pilih di Bawah ↓</a>
+            </div>
+
+            <div id="grid-15-fakultas" class="fakultas-grid">
+                <a href="#panel-fib" class="fak-card" data-name="fib ilmu pengetahuan budaya" onclick="bukaFakultas()">
+                    <div><h3>FIB</h3><span>Ilmu Pengetahuan Budaya </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fisip" class="fak-card" data-name="fisip ilmu sosial dan ilmu politik" onclick="bukaFakultas()">
+                    <div><h3>FISIP</h3><span>Ilmu Sosial & Ilmu Politik </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fh" class="fak-card" data-name="fh fakultas hukum" onclick="bukaFakultas()">
+                    <div><h3>FH</h3><span>Fakultas Hukum </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-ft" class="fak-card" data-name="ft fakultas teknik" onclick="bukaFakultas()">
+                    <div><h3>FT</h3><span>Fakultas Teknik </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fasilkom" class="fak-card" data-name="fasilkom ilmu komputer" onclick="bukaFakultas()">
+                    <div><h3>FASILKOM</h3><span>Ilmu Komputer </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-feb" class="fak-card" data-name="feb ekonomi dan bisnis" onclick="bukaFakultas()">
+                    <div><h3>FEB</h3><span>Ekonomi dan Bisnis </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-psikologi" class="fak-card" data-name="psikologi fakultas psikologi" onclick="bukaFakultas()">
+                    <div><h3>PSIKOLOGI</h3><span>Fakultas Psikologi </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fmipa" class="fak-card" data-name="fmipa matematika dan ilmu pengetahuan alam" onclick="bukaFakultas()">
+                    <div><h3>FMIPA</h3><span>Matematika & IPA </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fkm" class="fak-card" data-name="fkm kesehatan masyarakat" onclick="bukaFakultas()">
+                    <div><h3>FKM</h3><span>Kesehatan Masyarakat </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-fik" class="fak-card" data-name="fik ilmu keperawatan" onclick="bukaFakultas()">
+                    <div><h3>FIK</h3><span>Ilmu Keperawatan </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-ff" class="fak-card" data-name="ff fakultas farmasi" onclick="bukaFakultas()">
+                    <div><h3>FF</h3><span>Fakultas Farmasi </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-rik" class="fak-card" data-name="rik rumpun ilmu kesehatan" onclick="bukaFakultas()">
+                    <div><h3>RIK</h3><span>Rumpun Ilmu Kesehatan </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+                <a href="#panel-vokasi" class="fak-card" data-name="vokasi program pendidikan vokasi" onclick="bukaFakultas()">
+                    <div><h3>VOKASI</h3><span>Pendidikan Vokasi </span></div>
+                    <div class="fak-action">Lihat Lokasi →</div>
+                </a>
+            </div>
+
+<!-- 1. PANEL FIB (3 Lokasi) -->
+            <div id="panel-fib" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FIB</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fib-1.jpeg" alt="Foto Lokasi 1 FIB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung 9 FIB</h4>
+                            <p>Dispenser air minum tersedia di area Gedung 9 Fakultas Ilmu Pengetahuan Budaya.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Di samping booth kopi Seramu</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fib-2.jpg" alt="Foto Lokasi 2 FIB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung 6 FIB</h4>
+                            <p>Dispenser air minum tersedia di area akses masuk Gedung 6 FIB.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Di samping pintu masuk Gedung 6</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/fib-3.jpg" alt="Foto Lokasi 3 FIB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung 4 FIB</h4>
+                            <p>Dispenser air minum tersedia di area akses masuk Gedung 4 FIB.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Di samping pintu masuk Gedung 4</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FIB</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Ilmu+Pengetahuan+Budaya+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Ilmu+Pengetahuan+Budaya+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. PANEL FISIP (3 Lokasi) -->
+            <div id="panel-fisip" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FISIP</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fisip-1.jpg" alt="Foto Lokasi 1 FISIP"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung E FISIP</h4>
+                            <p>Titik refill air minum di area Gedung E FISIP UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Depan pintu masuk Gedung E</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fisip-2.jpg" alt="Foto Lokasi 2 FISIP"></div>
+                        <div class="lokasi-body">
+                            <h4>Musholla FISIP UI Lantai 2</h4>
+                            <p>Titik refill air minum di area tempat ibadah lantai 2 FISIP UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Area Musholla FISIP UI Lantai 2</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/fisip-3.jpg" alt="Foto Lokasi 3 FISIP"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung H FISIP</h4>
+                            <p>Titik refill air minum di area Gedung H FISIP UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Depan pintu masuk Gedung H</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FISIP</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Ilmu+Sosial+dan+Ilmu+Politik+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Ilmu+Sosial+dan+Ilmu+Politik+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 3. PANEL FH (5 Lokasi) -->
+            <div id="panel-fh" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FH</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fh-1.jpg" alt="Foto Lokasi 1 FH"></div>
+                        <div class="lokasi-body">
+                            <h4>Area Depan SNT FH</h4>
+                            <p>Dispenser air minum di area sekitar SNT Fakultas Hukum UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Depan SNT (sebelah kanan auditorium)</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fh-2.jpg" alt="Foto Lokasi 2 FH"></div>
+                        <div class="lokasi-body">
+                            <h4>Lobi Gedung A FH</h4>
+                            <p>Dispenser air minum di area lobi utama Gedung A Fakultas Hukum.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Depan lobi Gedung A</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/fh-3.jpg" alt="Foto Lokasi 3 FH"></div>
+                        <div class="lokasi-body">
+                            <h4>Area Auditorium FH</h4>
+                            <p>Dispenser air minum di sisi lain ruang auditorium Fakultas Hukum.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Sebelah kiri auditorium</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 4</div>
+                        <div class="foto-placeholder"><img src="images/fh-4.jpg" alt="Foto Lokasi 4 FH"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung ILRC Lantai 1</h4>
+                            <p>Dispenser air minum di lantai dasar gedung ILRC.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Sebelah Seramu, Gedung ILRC Lt. 1</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 5</div>
+                        <div class="foto-placeholder"><img src="images/fh-5.jpg" alt="Foto Lokasi 5 FH"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung ILRC Lantai 2</h4>
+                            <p>Dispenser air minum yang tersedia di area lantai 2 Gedung ILRC.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung ILRC Lt. 2</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FH</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Hukum+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Hukum+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 4. PANEL FT (3 Lokasi) -->
+            <div id="panel-ft" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FT</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/ft-1.jpg" alt="Foto Lokasi 1 FT"></div>
+                        <div class="lokasi-body">
+                            <h4>Lobby Gedung K FT</h4>
+                            <p>Tersedia dua unit dispenser berbeda yang letaknya berdekatan.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lobby Gedung K, dekat lift</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/ft-2.jpg" alt="Foto Lokasi 2 FT"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Engineering Center (EC)</h4>
+                            <p>Tersedia tiga unit dispenser yang letaknya berdekatan untuk sivitas FT.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Sebelah kiri pintu masuk Engineering Center</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/ft-3.jpg" alt="Foto Lokasi 3 FT"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung S Lantai 1</h4>
+                            <p>Dispenser air minum di area ruang perkuliahan Gedung S lantai dasar.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung S Lt. 1, depan kelas 101</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FT</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Teknik+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Teknik+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 5. PANEL FASILKOM (3 Lokasi) -->
+            <div id="panel-fasilkom" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FASILKOM</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fasilkom-1.jpg" alt="Foto Lokasi 1 FASILKOM"></div>
+                        <div class="lokasi-body">
+                            <h4>Fasilkom Gedung Lama (Gedung B)</h4>
+                            <p>Titik refill air minum yang berada di area gedung lama Fasilkom UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung B Lantai 2</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fasilkom-2.jpg" alt="Foto Lokasi 2 FASILKOM"></div>
+                        <div class="lokasi-body">
+                            <h4>Fasilkom Gedung Baru Lantai D</h4>
+                            <p>Titik refill air minum di area Gedung Baru Fakultas Ilmu Komputer.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung Baru Fasilkom Lantai D</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/fasilkom-3.jpg" alt="Foto Lokasi 3 FASILKOM"></div>
+                        <div class="lokasi-body">
+                            <h4>Student Lounge Gedung Baru Lt. 1</h4>
+                            <p>Fasilitas mesin pengisian air minum berbayar di area student lounge.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung Baru Lt. 1 Student Lounge (Berbayar)</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FASILKOM</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Ilmu+Komputer+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Ilmu+Komputer+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 6. PANEL FEB (7 Lokasi) -->
+            <div id="panel-feb" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FEB</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/feb-1.jpg" alt="Foto Lokasi 1 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung A Lantai 1 FEB</h4>
+                            <p>Dispenser air minum di lantai 1 Gedung A Fakultas Ekonomi dan Bisnis.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung A Lt. 1, di samping ruang panel</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/feb-2.jpg" alt="Foto Lokasi 2 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung A Lantai 2 FEB</h4>
+                            <p>Dispenser air minum di lantai 2 Gedung A Fakultas Ekonomi dan Bisnis.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung A Lt. 2, di samping ruang Lost and Found</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/feb-3.jpg" alt="Foto Lokasi 3 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung A Lantai 3 FEB</h4>
+                            <p>Dispenser air minum di lantai 3 Gedung A Fakultas Ekonomi dan Bisnis.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung A Lt. 3, di samping ruang Lost and Found</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 4</div>
+                        <div class="foto-placeholder"><img src="images/feb-4.jpeg" alt="Foto Lokasi 4 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung B Lantai 1 FEB</h4>
+                            <p>Dispenser air minum yang tersedia di area lantai dasar Gedung B FEB.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung B Lt. 1</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 5</div>
+                        <div class="foto-placeholder"><img src="images/feb-5.jpeg" alt="Foto Lokasi 5 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung B Lantai 2 FEB</h4>
+                            <p>Dispenser air minum yang tersedia di area lantai 2 Gedung B FEB.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung B Lt. 2</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 6</div>
+                        <div class="foto-placeholder"><img src="images/feb-6.jpg" alt="Foto Lokasi 6 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Student Center FEB Lantai 1</h4>
+                            <p>Dispenser air minum di area aktivitas mahasiswa Student Center lantai 1.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Student Center Lt. 1</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 7</div>
+                        <div class="foto-placeholder"><img src="images/feb-7.jpeg" alt="Foto Lokasi 7 FEB"></div>
+                        <div class="lokasi-body">
+                            <h4>Student Center FEB Lantai 2</h4>
+                            <p>Dispenser air minum di area aktivitas mahasiswa Student Center lantai 2.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Student Center Lt. 2</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FEB</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Ekonomi+dan+Bisnis+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Ekonomi+dan+Bisnis+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+<!-- 7. PANEL PSIKOLOGI (2 Lokasi) -->
+            <div id="panel-psikologi" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — PSIKOLOGI</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/psi-1.jpg" alt="Foto Lokasi 1 PSIKOLOGI"></div>
+                        <div class="lokasi-body">
+                            <h4>Area Gedung H Psikologi</h4>
+                            <p>Titik refill air minum di sekitar area ruang mahasiswa Fakultas Psikologi UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Dekat Gedung H, di depan pintu Student Lounge</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/psi-2.jpg" alt="Foto Lokasi 2 PSIKOLOGI"></div>
+                        <div class="lokasi-body">
+                            <h4>Selasar Gedung D Psikologi</h4>
+                            <p>Titik refill air minum yang mudah diakses di area selasar Gedung D.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Selasar Gedung D Lantai Dasar Fakultas Psikologi UI</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi PSIKOLOGI</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Psikologi+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Psikologi+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 8. PANEL FMIPA (2 Lokasi) -->
+            <div id="panel-fmipa" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FMIPA</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fmipa-1.jpg" alt="Foto Lokasi 1 FMIPA"></div>
+                        <div class="lokasi-body">
+                            <h4>Area Aula Prof. Dr. Ir. Soemantri Brodjonegoro</h4>
+                            <p>Dispenser air minum yang terletak di area depan aula utama FMIPA UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Depan Aula Soemantri Brodjonegoro, samping vending machine Collagen</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fmipa-2.jpg" alt="Foto Lokasi 2 FMIPA"></div>
+                        <div class="lokasi-body">
+                            <h4>Lab Multidisiplin FMIPA Lantai 1</h4>
+                            <p>Dispenser air minum di lantai dasar Gedung Laboratorium Multidisiplin FMIPA.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lab Multidisiplin Lt. 1, samping vending machine Tolak Angin</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FMIPA</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Matematika+dan+Ilmu+Pengetahuan+Alam+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Matematika+dan+Ilmu+Pengetahuan+Alam+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+      <!-- 9. PANEL FKM (2 Lokasi) -->
+            <div id="panel-fkm" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FKM</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fkm-1.jpg" alt="Foto Lokasi 1 FKM"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Baru FKM</h4>
+                            <p>Dispenser air minum yang berada di bagian dalam area pintu masuk Gedung Baru FKM.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Di dalam Gedung Baru FKM, samping pintu masuk</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fkm-2.jpg" alt="Foto Lokasi 2 FKM"></div>
+                        <div class="lokasi-body">
+                            <h4>Kantin Kesehatan (KanKes) FKM UI</h4>
+                            <p>Titik isi ulang air minum yang tersedia di kawasan kantin FKM UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Area Kantin Kesehatan (KanKes) FKM UI</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FKM</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Kesehatan+Masyarakat+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Kesehatan+Masyarakat+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 10. PANEL FIK (2 Lokasi) -->
+            <div id="panel-fik" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FIK</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/fik-1.jpeg" alt="Foto Lokasi 1 FIK"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FIK Pascasarjana (Area Depan)</h4>
+                            <p>Dispenser air minum di lantai 1 Gedung Pascasarjana Ilmu Keperawatan.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung FIK Pascasarjana Lt. 1, dekat pintu masuk depan</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/fik-2.jpeg" alt="Foto Lokasi 2 FIK"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FIK Pascasarjana (Area Belakang)</h4>
+                            <p>Dispenser air minum di lantai 1 dekat akses keluar menuju parkiran.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung FIK Pascasarjana Lt. 1, dekat pintu belakang arah parkiran</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FIK</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Ilmu+Keperawatan+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Ilmu+Keperawatan+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 11. PANEL FF (4 Lokasi) -->
+            <div id="panel-ff" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — FF</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/ff-1.jpg" alt="Foto Lokasi 1 FF"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FF Lantai 1</h4>
+                            <p>Dispenser air minum di lantai dasar Gedung Fakultas Farmasi UI.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Samping pintu Gedung FF Lt. 1</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/ff-2.jpg" alt="Foto Lokasi 2 FF"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FF Lantai 2</h4>
+                            <p>Dispenser air minum di area selasar laboratorium lantai 2.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Samping tangga, lorong lab Lt. 2</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/ff-3.jpg" alt="Foto Lokasi 3 FF"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FF Lantai 3</h4>
+                            <p>Dispenser air minum di area selasar laboratorium lantai 3.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Samping tangga, lorong lab Lt. 3</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 4</div>
+                        <div class="foto-placeholder"><img src="images/ff-4.jpg" alt="Foto Lokasi 4 FF"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung FF Lantai 4</h4>
+                            <p>Dispenser air minum di area selasar laboratorium lantai 4.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Samping tangga, lorong lab Lt. 4</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi FF</h4>
+                            <a href="https://maps.google.com/?q=Fakultas+Farmasi+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Fakultas+Farmasi+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 12. PANEL RIK (2 Lokasi) -->
+            <div id="panel-rik" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — RIK</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/rik-1.jpg" alt="Foto Lokasi 1 RIK"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung D RIK Lantai 2</h4>
+                            <p>Titik refill air minum yang tersedia di sekitar area mushola Gedung D RIK.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Mushola Gedung D Lt. 2</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/rik-2.jpg" alt="Foto Lokasi 2 RIK"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung C RIK Lantai 3</h4>
+                            <p>Titik refill air minum di area sudut lorong Gedung C Rumpun Ilmu Kesehatan.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lorong pojok Gedung C, samping pantry Lt. 3</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi RIK</h4>
+                            <a href="https://maps.google.com/?q=Rumpun+Ilmu+Kesehatan+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Rumpun+Ilmu+Kesehatan+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+<!-- 13. PANEL VOKASI (11 Lokasi) -->
+            <div id="panel-vokasi" class="fakultas-panel">
+                <div class="panel-top">
+                    <h3>📍 Titik Refill Air — VOKASI</h3>
+                    <a href="#grid-15-fakultas" class="btn-close-panel">✕ Tutup Lokasi</a>
+                </div>
+                <div class="lokasi-grid">
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 1</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-1.jpg" alt="Foto Lokasi 1 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 3</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 3 Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 3 Gedung Vokasi B, dekat toilet</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 2</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-2.jpg" alt="Foto Lokasi 2 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 6</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 6 Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 6 Gedung Vokasi B, dekat ruang kelas</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 3</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-3.jpg" alt="Foto Lokasi 3 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 5</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 5 Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 5 Gedung Vokasi B, dekat toilet</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 4</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-4.jpg" alt="Foto Lokasi 4 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 4</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 4 Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 4 Gedung Vokasi B, dekat mushola laki-laki</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 5</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-5.jpg" alt="Foto Lokasi 5 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 2</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 2 Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 2 Gedung Vokasi B, dekat ruang tunggu dosen</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 6</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-6.jpg" alt="Foto Lokasi 6 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi B — Lantai 1</h4>
+                            <p>Dispenser air minum yang tersedia di lantai dasar Gedung Vokasi B.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lantai 1 Gedung Vokasi B</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 7</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-7.jpg" alt="Foto Lokasi 7 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi C — Lantai 2</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 2 Gedung Vokasi C.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Gedung Vokasi C Lt. 2, dekat mushola</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 8</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-8.jpg" alt="Foto Lokasi 8 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi C — Lantai 3</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 3 Gedung Vokasi C.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 3, Gedung Vokasi C</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 9</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-9.jpg" alt="Foto Lokasi 9 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi C — Lantai 4</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 4 Gedung Vokasi C.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 4, Gedung Vokasi C</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 10</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-10.jpg" alt="Foto Lokasi 10 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi C — Lantai 5</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 5 Gedung Vokasi C.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 5, Gedung Vokasi C</div>
+                        </div>
+                    </div>
+                    <div class="lokasi-item">
+                        <div class="lokasi-badge">Lokasi 11</div>
+                        <div class="foto-placeholder"><img src="images/vokasi-11.jpg" alt="Foto Lokasi 11 VOKASI"></div>
+                        <div class="lokasi-body">
+                            <h4>Gedung Vokasi C — Lantai 6</h4>
+                            <p>Dispenser air minum yang tersedia di lantai 6 Gedung Vokasi C.</p>
+                            <div class="patokan-tag"><strong>Patokan:</strong> Lt. 6, Gedung Vokasi C</div>
+                        </div>
+                    </div>
+                    <div class="peta-panel-wrapper">
+                        <div class="peta-header">
+                            <h4> Peta Lokasi VOKASI</h4>
+                            <a href="https://maps.google.com/?q=Program+Pendidikan+Vokasi+Universitas+Indonesia" target="_blank" rel="noopener noreferrer" class="btn-maps-link">📍 Buka Maps</a>
+                        </div>
+                        <iframe src="https://maps.google.com/maps?q=Program+Pendidikan+Vokasi+Universitas+Indonesia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Kelompok 4 - REFLO | Universitas Indonesia</p>
+    </footer>
+
+    <script>
+        function bukaFakultas() {
+            document.getElementById('explore-section').classList.add('buka');
+        }
+
+        if (window.location.hash && (window.location.hash === '#explore-section' || window.location.hash.startsWith('#panel-') || window.location.hash === '#grid-15-fakultas')) {
+            bukaFakultas();
+        }
+
+        const searchInput = document.getElementById('search-fakultas');
+        const fakCards = document.querySelectorAll('.fak-card');
+
+        if (searchInput) {
+            searchInput.addEventListener('input', function() {
+                const keyword = this.value.toLowerCase();
+                fakCards.forEach(card => {
+                    const fakName = card.getAttribute('data-name');
+                    card.style.display = fakName.includes(keyword) ? '' : 'none';
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>
